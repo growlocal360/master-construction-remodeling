@@ -355,8 +355,8 @@ export default function Home() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <Image
-            src="/images/kitchen-painting-company-lake-charles.jpg"
-            alt="Kitchen painting company Lake Charles"
+            src="/images/sanding-stairs-1.jpg"
+            alt="Professional stair refinishing in Lake Charles"
             fill
             className="object-cover object-left md:object-center"
             priority
