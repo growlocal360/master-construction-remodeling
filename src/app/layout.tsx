@@ -8,12 +8,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Master Construction | Professional Painting Services in Southwest Louisiana",
-  description: "Transform your home with professional interior and exterior painting services. Serving Southwest Louisiana, Jeff Davis Parish, and Acadia Parish. Free estimates!",
-  keywords: "painting contractor, house painting, interior painting, exterior painting, Southwest Louisiana, Jeff Davis Parish, Acadia Parish, drywall repair, cabinet painting",
+  title: "Master Construction | Home Remodeling Services in Southwest Louisiana",
+  description: "Transform your home with professional remodeling services. Kitchen remodeling, bathroom renovations, room additions. Serving Southwest Louisiana. Free estimates!",
+  keywords: "home remodeling, kitchen remodeling, bathroom renovation, room addition, Southwest Louisiana, Jeff Davis Parish, Acadia Parish, home renovation, contractor",
   openGraph: {
-    title: "Master Construction | Professional Painting Services",
-    description: "Transform your home with professional painting services. Free estimates in Southwest Louisiana.",
+    title: "Master Construction | Home Remodeling Services",
+    description: "Transform your home with professional remodeling services. Free estimates in Southwest Louisiana.",
     type: "website",
     locale: "en_US",
   },
@@ -34,7 +34,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "name": "Master Construction",
-              "description": "Professional painting services for residential and light commercial properties in Southwest Louisiana",
+              "description": "Professional home remodeling services for residential properties in Southwest Louisiana",
               "telephone": "(337) 570-1571",
               "email": "freshpaintprofessionals@gmail.com",
               "areaServed": [
@@ -43,10 +43,10 @@ export default function RootLayout({
                 "Acadia Parish"
               ],
               "serviceType": [
-                "Interior Painting",
-                "Exterior Painting",
-                "Drywall Repair",
-                "Cabinet Painting"
+                "Kitchen Remodeling",
+                "Bathroom Remodeling",
+                "Room Additions",
+                "Home Renovations"
               ],
               "priceRange": "$$"
             })

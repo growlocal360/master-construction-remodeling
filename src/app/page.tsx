@@ -114,33 +114,33 @@ const GHL_WEBHOOK_URL = "https://services.leadconnectorhq.com/hooks/N0HCE1gbacbI
 const services = [
   {
     icon: <HomeIcon />,
-    title: "Interior Painting",
-    description: "Transform your living spaces with expert interior painting. Kitchens, bathrooms, bedrooms, living areas – we do it all with precision and care."
-  },
-  {
-    icon: <PaintBrushIcon />,
-    title: "Exterior Painting",
-    description: "Protect and beautify your home's exterior. We use premium paints that withstand Louisiana's climate while making your home stand out."
-  },
-  {
-    icon: <WrenchIcon />,
-    title: "Drywall Repair",
-    description: "Dents, dings, holes, and cracks? We repair all sheetrock damage before painting, giving you a flawless, smooth finish every time."
-  },
-  {
-    icon: <LayersIcon />,
-    title: "Cabinet Refinishing",
-    description: "Give your kitchen or bathroom a fresh look without the cost of replacement. Our cabinet painting transforms dated cabinets beautifully."
-  },
-  {
-    icon: <PaletteIcon />,
-    title: "Color Consultation",
-    description: "Not sure which colors to choose? Our experts help you select the perfect palette to complement your home and personal style."
+    title: "Kitchen Remodeling",
+    description: "Transform your kitchen into the heart of your home. Custom cabinets, countertops, flooring, and layouts designed for how you live."
   },
   {
     icon: <SparklesIcon />,
-    title: "Surface Preparation",
-    description: "Proper prep is the secret to lasting results. We thoroughly prepare all surfaces for a professional, long-lasting finish."
+    title: "Bathroom Remodeling",
+    description: "Create your dream bathroom retreat. From simple updates to complete renovations with modern fixtures, tile, and vanities."
+  },
+  {
+    icon: <LayersIcon />,
+    title: "Room Additions",
+    description: "Need more space? We build seamless additions that blend perfectly with your existing home – extra bedrooms, family rooms, or home offices."
+  },
+  {
+    icon: <WrenchIcon />,
+    title: "Whole Home Renovations",
+    description: "Ready for a complete transformation? We handle full home renovations from planning to completion, managing every detail."
+  },
+  {
+    icon: <PaletteIcon />,
+    title: "Flooring & Tile",
+    description: "Upgrade your floors with hardwood, tile, luxury vinyl, or natural stone. Expert installation for lasting beauty and durability."
+  },
+  {
+    icon: <PaintBrushIcon />,
+    title: "Interior Finishing",
+    description: "Complete your remodel with professional painting, trim work, and finishing touches that bring your vision to life."
   }
 ];
 
@@ -150,19 +150,19 @@ const testimonials = [
     name: "Sarah M.",
     location: "Jennings, LA",
     rating: 5,
-    text: "Master Construction transformed our outdated living room into something we're proud to show off. The crew was professional, clean, and finished ahead of schedule. Highly recommend!"
+    text: "Master Construction transformed our outdated kitchen into a beautiful modern space. The crew was professional, clean, and finished on schedule. We couldn't be happier!"
   },
   {
     name: "Robert & Lisa T.",
     location: "Crowley, LA",
     rating: 5,
-    text: "We had several drywall repairs needed along with painting. They handled everything seamlessly – one call, one crew, one bill. Our home looks brand new!"
+    text: "Our bathroom remodel exceeded all expectations. From the tile work to the new vanity, every detail was perfect. They handled everything seamlessly!"
   },
   {
     name: "Michael D.",
     location: "Welsh, LA",
     rating: 5,
-    text: "The exterior of our home hadn't been painted in 15 years. The team did an incredible job prepping and painting. Our neighbors keep stopping to compliment us!"
+    text: "We added a new master suite to our home and the quality is outstanding. The addition blends perfectly with our existing house. Highly recommend!"
   }
 ];
 
@@ -170,18 +170,18 @@ const testimonials = [
 const processSteps = [
   {
     number: "1",
-    title: "Free Estimate",
-    description: "We'll schedule to assess your project in person, answer questions, and provide a detailed, no-obligation estimate. Simply call or fill out the form."
+    title: "Free Consultation",
+    description: "We'll meet with you to discuss your vision, assess the space, and provide a detailed, no-obligation estimate. Simply call or fill out the form."
   },
   {
     number: "2",
-    title: "We Paint",
-    description: "Our professional crew arrives on time, protects your belongings, and completes your project with care."
+    title: "We Build",
+    description: "Our skilled craftsmen bring your project to life with quality materials and expert workmanship, keeping you informed every step of the way."
   },
   {
     number: "3",
     title: "You Love It",
-    description: "Walk through your transformed space. We're not done until you're completely satisfied with the results."
+    description: "Walk through your transformed space. We're not done until you're completely satisfied with every detail."
   }
 ];
 
@@ -190,8 +190,8 @@ const whyChooseUs = [
   { text: "Local to Southwest Louisiana – we know the climate and homes here" },
   { text: "Free, detailed estimates with no hidden fees" },
   { text: "Clean, professional, and respectful crews" },
-  { text: "Premium quality paints and materials" },
-  { text: "Drywall and sheetrock repair included – one-stop solution" },
+  { text: "Quality materials and expert craftsmanship" },
+  { text: "Full-service remodeling – one team handles everything" },
   { text: "100% satisfaction guaranteed on every project" }
 ];
 
@@ -384,10 +384,10 @@ export default function Home() {
                 <span className="text-white text-sm font-medium">5-Star Google Reviews</span>
               </div>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 animate-fade-in-up leading-none" style={{ color: 'white' }}>
-                Give Your Home the Fresh, Professional Paint It Deserves
+                Transform Your Home With Expert Remodeling
               </h1>
               <p className="text-base md:text-lg opacity-90 mb-8 animate-fade-in-up animate-delay-100 leading-relaxed">
-                Professional painting services that transform your space. From refreshing a single room to complete interior and exterior makeovers.
+                Professional remodeling services that bring your vision to life. Kitchens, bathrooms, additions, and whole-home renovations.
               </p>
 
               {/* Trust Indicators */}
@@ -409,7 +409,7 @@ export default function Home() {
 
             {/* Right Side - Multi-Step Form */}
             <div className="rounded-xl p-6 md:p-8 shadow-xl animate-fade-in-up" style={{ backgroundColor: 'rgba(255, 255, 255, 0.92)' }}>
-              <h2 className="text-2xl md:text-3xl font-semibold mb-2 text-primary">Get Your Free Painting Estimate</h2>
+              <h2 className="text-2xl md:text-3xl font-semibold mb-2 text-primary">Get Your Free Remodeling Estimate</h2>
               <p className="text-sm text-gray-500 mb-6">Step {heroFormStep} of 2</p>
 
               {/* Progress Bar */}
@@ -440,11 +440,11 @@ export default function Home() {
                         className="form-select"
                       >
                         <option value="">Select project type...</option>
-                        <option value="interior">Interior Painting</option>
-                        <option value="exterior">Exterior Painting</option>
-                        <option value="both">Both Interior & Exterior</option>
-                        <option value="cabinets">Cabinet Painting</option>
-                        <option value="not-sure">Not Sure Yet</option>
+                        <option value="kitchen">Kitchen Remodeling</option>
+                        <option value="bathroom">Bathroom Remodeling</option>
+                        <option value="addition">Room Addition</option>
+                        <option value="whole-home">Whole Home Renovation</option>
+                        <option value="other">Other / Not Sure</option>
                       </select>
                     </div>
 
@@ -589,19 +589,19 @@ export default function Home() {
       {/* Pain Points Section */}
       <section className="section bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="section-title">Tired of Looking at the Same Old Walls?</h2>
+          <h2 className="section-title">Ready to Finally Love Your Home Again?</h2>
           <p className="section-subtitle">
             Your home should be a place you love – not a constant reminder of projects you&apos;ve been putting off.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
             {[
-              "Outdated colors that don't match your style anymore",
-              "Scuffed, scratched, and worn-out walls",
-              "Dents, dings, and nail holes that catch your eye",
-              "Peeling or chipping paint on the exterior",
-              "Rooms that feel tired, dark, or uninviting",
-              "Cabinets that make your kitchen look dated"
+              "An outdated kitchen that doesn't work for your family",
+              "A cramped bathroom that needs a complete refresh",
+              "Running out of space as your family grows",
+              "Worn flooring that's seen better days",
+              "Rooms that feel closed off or poorly laid out",
+              "A home that doesn't match your lifestyle anymore"
             ].map((pain, index) => (
               <div
                 key={index}
@@ -684,9 +684,9 @@ export default function Home() {
       {/* Services Section */}
       <section id="services" className="section bg-gray-50">
         <div className="container mx-auto px-4">
-          <h2 className="section-title">Our Services</h2>
+          <h2 className="section-title">Our Remodeling Services</h2>
           <p className="section-subtitle">
-            From prep to final coat, we handle every detail with care.
+            From design to completion, we handle every detail with care.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -711,7 +711,7 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <h2 className="section-title">Why Choose Us</h2>
           <p className="section-subtitle">
-            We&apos;re not just painters – we&apos;re your neighbors, serving our community with quality and care.
+            We&apos;re not just contractors – we&apos;re your neighbors, serving our community with quality and care.
           </p>
 
           <div className="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
@@ -843,7 +843,7 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-5xl font-semibold mb-4 text-white">Get Your Free Painting Estimate</h2>
+              <h2 className="text-3xl md:text-5xl font-semibold mb-4 text-white">Get Your Free Remodeling Estimate</h2>
               <p className="text-base opacity-80">
                 Most estimates provided within 24-48 hours.
               </p>
@@ -934,11 +934,11 @@ export default function Home() {
                       className="form-select"
                     >
                       <option value="">Select project type...</option>
-                      <option value="interior">Interior Painting</option>
-                      <option value="exterior">Exterior Painting</option>
-                      <option value="both">Both Interior & Exterior</option>
-                      <option value="cabinets">Cabinet Painting</option>
-                      <option value="not-sure">Not Sure Yet</option>
+                      <option value="kitchen">Kitchen Remodeling</option>
+                      <option value="bathroom">Bathroom Remodeling</option>
+                      <option value="addition">Room Addition</option>
+                      <option value="whole-home">Whole Home Renovation</option>
+                      <option value="other">Other / Not Sure</option>
                     </select>
                   </div>
 
@@ -1089,7 +1089,7 @@ export default function Home() {
           style={{ backgroundColor: '#d87716', color: 'white' }}
         >
           <PhoneIcon />
-          <span>Call Now for Free Estimate</span>
+          <span>Call Now for Free Consultation</span>
         </a>
       </div>
 
